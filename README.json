@@ -47,7 +47,7 @@
                 "open_issues": 100,
                 "owner": "microsoft",
                 "repo": "Graphormer",
-                "stars": 2486,
+                "stars": 2487,
                 "topics": [
                   "ai4science",
                   "deep-learning",
@@ -303,10 +303,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2023,
+                "open_issues": 2025,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39574,
+                "stars": 39583,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -912,10 +912,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-20T19:01:34Z",
-            "open_issues": 1302,
+            "open_issues": 1303,
             "owner": "deepchem",
             "repo": "deepchem",
-            "stars": 7166,
+            "stars": 7168,
             "topics": [
               "biology",
               "deep-learning",
@@ -1017,7 +1017,7 @@
             "open_issues": 0,
             "owner": "AstraZeneca",
             "repo": "awesome-explainable-graph-reasoning",
-            "stars": 1993,
+            "stars": 1994,
             "topics": [
               "awesome-list",
               "deep-learning",
@@ -1116,7 +1116,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T11:13:31.584Z",
+    "last_updated": "2026-11-29T11:18:44.739Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for machine learning for small-molecule drug discovery",
